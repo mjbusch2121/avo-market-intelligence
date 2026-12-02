@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-11-26T02:46:57+00:00",
+ "fetched_at": "2026-12-02T15:54:57+00:00",
  "primary": "roni",
  "roni": {
   "latest": {
    "season": "ASO",
    "year": 2026,
-   "anom": 1.97,
-   "phase": "strong El Ni\u00f1o"
+   "anom": 2.01,
+   "phase": "very strong El Ni\u00f1o"
   },
   "trend": "strengthening",
   "three_seasons_ago": {
@@ -14,7 +14,7 @@
    "year": 2026,
    "anom": 0.97
   },
-  "delta3": 1.0,
+  "delta3": 1.04,
   "consecutive_seasons": 4,
   "established_event": false,
   "series": [
@@ -196,7 +196,7 @@
    {
     "season": "ASO",
     "year": 2026,
-    "anom": 1.97
+    "anom": 2.01
    }
   ]
  },
@@ -204,7 +204,7 @@
   "latest": {
    "season": "ASO",
    "year": 2026,
-   "anom": 2.46,
+   "anom": 2.51,
    "phase": "very strong El Ni\u00f1o"
   },
   "trend": "strengthening",
@@ -213,7 +213,7 @@
    "year": 2026,
    "anom": 1.39
   },
-  "delta3": 1.07,
+  "delta3": 1.12,
   "consecutive_seasons": 5,
   "established_event": true,
   "series": [
@@ -395,7 +395,7 @@
    {
     "season": "ASO",
     "year": 2026,
-    "anom": 2.46
+    "anom": 2.51
    }
   ]
  },
@@ -406,17 +406,12 @@
  },
  "nino12": {
   "latest": {
-   "week": "2026-11-18",
-   "nino12_anom": 5.7,
-   "nino34_anom": 3.3,
-   "divergence": 2.4
+   "week": "2026-11-25",
+   "nino12_anom": 5.9,
+   "nino34_anom": 3.4,
+   "divergence": 2.5
   },
   "series": [
-   {
-    "week": "2024-11-27",
-    "nino12_anom": 0.3,
-    "nino34_anom": -0.3
-   },
    {
     "week": "2024-12-04",
     "nino12_anom": 0.1,
@@ -919,7 +914,7 @@
    },
    {
     "week": "2026-11-04",
-    "nino12_anom": 5.6,
+    "nino12_anom": 5.5,
     "nino34_anom": 3.3
    },
    {
@@ -931,6 +926,11 @@
     "week": "2026-11-18",
     "nino12_anom": 5.7,
     "nino34_anom": 3.3
+   },
+   {
+    "week": "2026-11-25",
+    "nino12_anom": 5.9,
+    "nino34_anom": 3.4
    }
   ]
  }
