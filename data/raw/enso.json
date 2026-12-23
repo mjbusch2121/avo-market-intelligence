@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-17T01:24:58+00:00",
+ "fetched_at": "2026-12-23T00:08:53+00:00",
  "primary": "roni",
  "roni": {
   "latest": {
@@ -406,17 +406,12 @@
  },
  "nino12": {
   "latest": {
-   "week": "2026-12-09",
-   "nino12_anom": 6.4,
+   "week": "2026-12-16",
+   "nino12_anom": 6.0,
    "nino34_anom": 3.6,
-   "divergence": 2.8
+   "divergence": 2.4
   },
   "series": [
-   {
-    "week": "2024-12-18",
-    "nino12_anom": -0.2,
-    "nino34_anom": -0.8
-   },
    {
     "week": "2024-12-25",
     "nino12_anom": -0.2,
@@ -919,7 +914,7 @@
    },
    {
     "week": "2026-11-25",
-    "nino12_anom": 5.9,
+    "nino12_anom": 6.1,
     "nino34_anom": 3.4
    },
    {
@@ -930,6 +925,11 @@
    {
     "week": "2026-12-09",
     "nino12_anom": 6.4,
+    "nino34_anom": 3.6
+   },
+   {
+    "week": "2026-12-16",
+    "nino12_anom": 6.0,
     "nino34_anom": 3.6
    }
   ]
