@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-23T00:08:47+00:00",
- "report_date": "2026-12-22",
+ "fetched_at": "2026-12-24T00:09:11+00:00",
+ "report_date": "2026-12-23",
  "prior_report_dates": [
+  "2026-12-22",
   "2026-12-21",
   "2026-12-18",
   "2026-12-17",
-  "2026-12-16",
-  "2026-12-15"
+  "2026-12-16"
  ],
  "rows": [
   {
@@ -19,7 +19,7 @@
    "high": 46.25,
    "mostly_low": 44.25,
    "mostly_high": 46.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": "Occasional Higher."
@@ -34,7 +34,7 @@
    "high": 48.25,
    "mostly_low": 44.25,
    "mostly_high": 46.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": "Occasional Higher."
@@ -49,7 +49,7 @@
    "high": 44.25,
    "mostly_low": 38.25,
    "mostly_high": 40.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -64,7 +64,7 @@
    "high": 28.25,
    "mostly_low": 26.25,
    "mostly_high": 28.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -79,7 +79,7 @@
    "high": 32.25,
    "mostly_low": 28.25,
    "mostly_high": 30.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -94,7 +94,7 @@
    "high": 36.25,
    "mostly_low": 32.25,
    "mostly_high": 34.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -109,7 +109,7 @@
    "high": 36.25,
    "mostly_low": 32.25,
    "mostly_high": 34.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -124,7 +124,7 @@
    "high": 36.25,
    "mostly_low": 32.25,
    "mostly_high": 34.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -139,7 +139,7 @@
    "high": 36.25,
    "mostly_low": 32.25,
    "mostly_high": 34.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -154,7 +154,7 @@
    "high": 34.25,
    "mostly_low": 32.25,
    "mostly_high": 34.25,
-   "market_tone": "Conventional 32s-48s lower. others about steady.",
+   "market_tone": "About Steady",
    "supply_tone": null,
    "demand_tone": "MODERATE",
    "comment": null
@@ -162,6 +162,116 @@
  ],
  "recent_rows": [
   {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "60s",
+   "organic": "Y",
+   "mostly_low": 44.25,
+   "mostly_high": 46.25,
+   "comment": "Occasional Higher."
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "48s",
+   "organic": "Y",
+   "mostly_low": 44.25,
+   "mostly_high": 46.25,
+   "comment": "Occasional Higher."
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "70s",
+   "organic": "Y",
+   "mostly_low": 38.25,
+   "mostly_high": 40.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "84s",
+   "organic": "N",
+   "mostly_low": 26.25,
+   "mostly_high": 28.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "70s",
+   "organic": "N",
+   "mostly_low": 28.25,
+   "mostly_high": 30.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "32s",
+   "organic": "N",
+   "mostly_low": 32.25,
+   "mostly_high": 34.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "36s",
+   "organic": "N",
+   "mostly_low": 32.25,
+   "mostly_high": 34.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "40s",
+   "organic": "N",
+   "mostly_low": 32.25,
+   "mostly_high": 34.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "48s",
+   "organic": "N",
+   "mostly_low": 32.25,
+   "mostly_high": 34.25,
+   "comment": null
+  },
+  {
+   "report_date": "2026-12-23",
+   "district": "MEXICO CROSSINGS THROUGH TEXAS",
+   "variety": "HASS",
+   "package": "cartons 2 layer",
+   "size": "60s",
+   "organic": "N",
+   "mostly_low": 32.25,
+   "mostly_high": 34.25,
+   "comment": null
+  },
+  {
    "report_date": "2026-12-22",
    "district": "MEXICO CROSSINGS THROUGH TEXAS",
    "variety": "HASS",
@@ -926,116 +1036,6 @@
    "variety": "HASS",
    "package": "cartons 2 layer",
    "size": "40s",
-   "organic": "N",
-   "mostly_low": 30.25,
-   "mostly_high": 32.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "60s",
-   "organic": "Y",
-   "mostly_low": 42.25,
-   "mostly_high": 44.25,
-   "comment": "Occasional Higher."
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "48s",
-   "organic": "Y",
-   "mostly_low": 42.25,
-   "mostly_high": 44.25,
-   "comment": "Occasional Higher."
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "70s",
-   "organic": "Y",
-   "mostly_low": 38.25,
-   "mostly_high": 40.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "40s",
-   "organic": "N",
-   "mostly_low": 30.25,
-   "mostly_high": 32.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "48s",
-   "organic": "N",
-   "mostly_low": 30.25,
-   "mostly_high": 32.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "60s",
-   "organic": "N",
-   "mostly_low": 28.25,
-   "mostly_high": 30.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "84s",
-   "organic": "N",
-   "mostly_low": 24.25,
-   "mostly_high": 26.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "70s",
-   "organic": "N",
-   "mostly_low": 26.25,
-   "mostly_high": 28.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "32s",
-   "organic": "N",
-   "mostly_low": 30.25,
-   "mostly_high": 32.25,
-   "comment": null
-  },
-  {
-   "report_date": "2026-12-11",
-   "district": "MEXICO CROSSINGS THROUGH TEXAS",
-   "variety": "HASS",
-   "package": "cartons 2 layer",
-   "size": "36s",
    "organic": "N",
    "mostly_low": 30.25,
    "mostly_high": 32.25,

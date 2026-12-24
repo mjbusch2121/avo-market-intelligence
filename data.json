@@ -1,16 +1,17 @@
 {
- "generated_at": "2026-12-23T00:08:54Z",
+ "generated_at": "2026-12-24T00:09:22Z",
  "week": {
   "end": "2026-12-19",
   "label": "Week ending Dec 19, 2026"
  },
- "headline": "Mexico shipped 45.6M lbs in the latest week, 30% below its recent weekly average (65.4M); Texas-crossing Hass 48s FOB firmed 13.7% at $33.25; S. Texas\u2192LA/Dallas truck rates flat/flat wk/wk; diesel down 0.23 at $4.79/gal; Lambayeque, Peru weather bears watching.",
- "headline_asof": "Supply & pricing wk ending 2026-12-19 \u00b7 Freight 2026-12-15 \u00b7 Diesel 2026-12-21",
+ "headline": "Mexico shipped 45.6M lbs in the latest week, 30% below its recent weekly average (65.4M); Texas-crossing Hass 48s FOB firmed 13.7% at $33.25; S. Texas\u2192LA/Dallas truck rates +5%/flat wk/wk; diesel down 0.23 at $4.79/gal; Lambayeque, Peru weather bears watching.",
+ "headline_asof": "Supply & pricing wk ending 2026-12-19 \u00b7 Freight 2026-12-22 \u00b7 Diesel 2026-12-21",
  "signals": [
   "Central Pacific ocean temperatures are +3.6\u00b0C above normal (week of Dec 16). The three-month average reads very strong El Ni\u00f1o at +2.15 for SON 2026 and is strengthening, up from +1.36 three seasons ago; the three-month average trails a fast-developing event, so conditions are likely stronger than that label suggests. Near-term: Michoac\u00e1n / Jalisco \u2014 moisture stress on fruit sizing now \u2014 risk of a smaller size curve on the current harvest. Forward: Michoac\u00e1n / Jalisco \u2014 the Aug-Sep Loca bloom is setting the May-Sep 2027 crop.",
   "Ocean temperatures off northern Peru are 6.0\u00b0C above normal \u2014 near the warmest in 45 years of records. Warm coastal water at this level preceded the severe flooding in Lambayeque and Piura in 1998, 2017 and 2023. The warming is concentrated on the Peru coast rather than the central Pacific, the pattern behind those events. Watch the January\u2013March rain window for field access and packhouse logistics.",
   "Texas-crossing Hass 48s FOB jumped 14% week-over-week to $33.25 \u2014 an unusually large move for this point in the season (the largest same-week move in 4 seasons of history).",
-  "Lambayeque (Motupe/Olmos), Peru: Heavy rain ahead (478 mm/14d) \u2014 expect harvest and packing slowdowns hitting arrivals in 2-4 weeks."
+  "Truck availability tight out of Nogales AZ crossings (slight shortage on all loads, rates +2% to +64% wk/wk). No lane from this origin is shown on the freight card.",
+  "Lambayeque (Motupe/Olmos), Peru: Heavy rain ahead (260 mm/14d) \u2014 expect harvest and packing slowdowns hitting arrivals in 2-4 weeks."
  ],
  "kpis": [
   {
@@ -33,8 +34,8 @@
   },
   {
    "label": "Freight: S. Texas crossings \u2192 LA",
-   "value": "$3,400\u20134,000",
-   "delta_pct": null,
+   "value": "$3,400\u20134,600",
+   "delta_pct": 5,
    "sub": "vs prior wk \u00b7 from S. Texas crossings (McAllen/Pharr) \u00b7 mixed-produce rate"
   },
   {
@@ -46,45 +47,45 @@
  ],
  "feeds": {
   "supply": {
-   "fetched_at": "2026-12-23T00:08:47+00:00",
+   "fetched_at": "2026-12-24T00:09:11+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null
   },
   "pricing": {
-   "fetched_at": "2026-12-23T00:08:47+00:00",
+   "fetched_at": "2026-12-24T00:09:11+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null
   },
   "freight": {
-   "fetched_at": "2026-12-23T00:08:48+00:00",
+   "fetched_at": "2026-12-24T00:09:12+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null
   },
   "diesel": {
-   "fetched_at": "2026-12-23T00:08:51+00:00",
+   "fetched_at": "2026-12-24T00:09:15+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null
   },
   "weather": {
-   "fetched_at": "2026-12-23T00:08:52+00:00",
+   "fetched_at": "2026-12-24T00:09:21+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null
   },
   "_stale_after_days": 8,
   "enso": {
-   "fetched_at": "2026-12-23T00:08:53+00:00",
+   "fetched_at": "2026-12-24T00:09:21+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null,
    "stale_after_days": 45
   },
   "enso_weekly": {
-   "fetched_at": "2026-12-23T00:08:53+00:00",
+   "fetched_at": "2026-12-24T00:09:21+00:00",
    "fetch_age_days": 0,
    "stale": false,
    "fetch_error": null,
@@ -94,17 +95,17 @@
  "supply": {
   "week_end": "2026-12-19",
   "imports_agg": {
-   "lbs": 4633196,
-   "wow_pct": 11.2
+   "lbs": 4667571,
+   "wow_pct": 12.0
   },
-  "total_lbs": 50214233,
-  "total_lbs_all_regions": 50214233,
+  "total_lbs": 50248608,
+  "total_lbs_all_regions": 50248608,
   "total_excludes": [],
   "exclude_reasons": {},
-  "total_wow_pct": -37.9,
-  "total_vs_3yr_pct": -5.9,
-  "total_roll4_lbs": 286205055,
-  "total_roll4_pct": 46.8,
+  "total_wow_pct": -37.8,
+  "total_vs_3yr_pct": -5.8,
+  "total_roll4_lbs": 286239430,
+  "total_roll4_pct": 46.9,
   "total_roll4_baseline_lbs": 216663736,
   "total_roll4_vs_baseline_pct": 32.1,
   "baseline_n": 16,
@@ -135,7 +136,7 @@
     ],
     "avg_prior4_lbs": 65360087.2,
     "vs_avg_pct": -30.3,
-    "vol_share": 0.936,
+    "vol_share": 0.9359,
     "minor": false,
     "gap_reason": null
    },
@@ -222,20 +223,20 @@
    {
     "key": "other",
     "name": "Other imports",
-    "lbs": 3065799,
+    "lbs": 3100174,
     "partial": false,
     "partial_reason": null,
-    "wow_pct": 7.7,
-    "roll4_lbs": 11792804,
+    "wow_pct": 8.9,
+    "roll4_lbs": 11827179,
     "roll4_prior_lbs": 8857089,
-    "roll4_pct": 33.1,
-    "vs_3yr_pct": 21.4,
+    "roll4_pct": 33.5,
+    "vs_3yr_pct": 22.7,
     "season": {
      "status": "active",
      "message": null,
      "last_reported": "2026-12-19"
     },
-    "vol_share": 0.0412,
+    "vol_share": 0.0413,
     "minor": true,
     "gap_reason": null
    }
@@ -785,7 +786,7 @@
     "peru": 0,
     "colombia": 1567397,
     "chile": 0,
-    "other": 3065799
+    "other": 3100174
    }
   ]
  },
@@ -802,7 +803,7 @@
    "week": "2026-12-19",
    "prior_week": "2026-12-12"
   },
-  "report_date": "2026-12-22",
+  "report_date": "2026-12-23",
   "table": [
    {
     "district": "MEXICO CROSSINGS THROUGH TEXAS",
@@ -860,7 +861,7 @@
      }
     ],
     "tone": {
-     "market": "Conventional 32s-48s lower. others about steady.",
+     "market": "About Steady",
      "supply": null,
      "demand": "MODERATE"
     }
@@ -1243,7 +1244,7 @@
   }
  },
  "freight": {
-  "report_date": "2026-12-15",
+  "report_date": "2026-12-22",
   "lanes": [
    {
     "dest": "Los Angeles",
@@ -1251,12 +1252,12 @@
     "origin_short": "S. Texas crossings (McAllen/Pharr)",
     "origin_is_preferred": true,
     "avocado_group": false,
-    "availability": "Adequate",
+    "availability": "Slight Shortage",
     "low": 3400,
-    "high": 4000,
+    "high": 4600,
     "mostly_low": 3600,
-    "mostly_high": 3800,
-    "wow_pct": 0,
+    "mostly_high": 4200,
+    "wow_pct": 5,
     "wow_reported": true
    },
    {
@@ -1265,7 +1266,7 @@
     "origin_short": "S. Texas crossings (McAllen/Pharr)",
     "origin_is_preferred": true,
     "avocado_group": false,
-    "availability": "Adequate",
+    "availability": "Slight Shortage",
     "low": 2200,
     "high": 2600,
     "mostly_low": 2200,
@@ -1279,12 +1280,12 @@
     "origin_short": "S. Texas crossings (McAllen/Pharr)",
     "origin_is_preferred": true,
     "avocado_group": false,
-    "availability": "Adequate",
+    "availability": "Slight Shortage",
     "low": 5800,
-    "high": 6200,
+    "high": 6600,
     "mostly_low": 5800,
-    "mostly_high": 6000,
-    "wow_pct": 0,
+    "mostly_high": 6400,
+    "wow_pct": 3,
     "wow_reported": true
    },
    {
@@ -1293,46 +1294,46 @@
     "origin_short": "S. Texas crossings (McAllen/Pharr)",
     "origin_is_preferred": true,
     "avocado_group": false,
-    "availability": "Adequate",
+    "availability": "Slight Shortage",
     "low": 6300,
-    "high": 6800,
+    "high": 7200,
     "mostly_low": 6500,
-    "mostly_high": 6700,
-    "wow_pct": 0,
+    "mostly_high": 6800,
+    "wow_pct": 1,
     "wow_reported": true
    }
   ],
   "availability": [
    {
     "district": "S. Texas crossings (McAllen/Pharr)",
-    "status": "Adequate",
+    "status": "Slight Shortage",
     "basis": "all loads",
-    "wow_min": -4,
-    "wow_max": 0
+    "wow_min": 0,
+    "wow_max": 5
    },
    {
     "district": "South & Central CA",
     "status": "Adequate",
     "basis": "avocado loads",
-    "wow_min": -10,
-    "wow_max": 16
+    "wow_min": -7,
+    "wow_max": 6
    },
    {
     "district": "Oxnard district CA",
     "status": "Adequate",
     "basis": "all loads",
-    "wow_min": -1,
-    "wow_max": 27
+    "wow_min": -14,
+    "wow_max": 0
    },
    {
     "district": "Nogales AZ crossings",
-    "status": "Adequate",
+    "status": "Slight Shortage",
     "basis": "all loads",
-    "wow_min": null,
-    "wow_max": null
+    "wow_min": 2,
+    "wow_max": 64
    }
   ],
-  "stale_days": 8,
+  "stale_days": 2,
   "fetch_error": null,
   "stale_after_days": 10
  },
@@ -1805,22 +1806,22 @@
     "past7": {
      "days": 7,
      "rain_mm": 2.3,
-     "tmax_avg_c": 22.4,
-     "tmin_avg_c": 10.5,
+     "tmax_avg_c": 22.3,
+     "tmin_avg_c": 10.8,
      "tmax_peak_c": 23.9,
      "tmax_peak_date": "2026-12-17",
-     "tmax_peak_lead_days": 2,
-     "tmin_low_c": 7.9
+     "tmax_peak_lead_days": 1,
+     "tmin_low_c": 9.2
     },
     "next14": {
      "days": 14,
-     "rain_mm": 4.5,
-     "tmax_avg_c": 21.9,
-     "tmin_avg_c": 9.8,
+     "rain_mm": 6.8,
+     "tmax_avg_c": 22.3,
+     "tmin_avg_c": 9.7,
      "tmax_peak_c": 25.3,
      "tmax_peak_date": "2026-12-27",
-     "tmax_peak_lead_days": 5,
-     "tmin_low_c": 5.4
+     "tmax_peak_lead_days": 4,
+     "tmin_low_c": 5.2
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -1836,23 +1837,23 @@
     "role": "Second Mexican export state",
     "past7": {
      "days": 7,
-     "rain_mm": 2.0,
-     "tmax_avg_c": 22.3,
-     "tmin_avg_c": 13.0,
+     "rain_mm": 3.5,
+     "tmax_avg_c": 22.1,
+     "tmin_avg_c": 13.2,
      "tmax_peak_c": 23.2,
      "tmax_peak_date": "2026-12-17",
-     "tmax_peak_lead_days": 2,
-     "tmin_low_c": 11.3
+     "tmax_peak_lead_days": 1,
+     "tmin_low_c": 12.3
     },
     "next14": {
      "days": 14,
-     "rain_mm": 3.6,
-     "tmax_avg_c": 22.9,
-     "tmin_avg_c": 12.2,
-     "tmax_peak_c": 25.5,
-     "tmax_peak_date": "2026-12-29",
-     "tmax_peak_lead_days": 7,
-     "tmin_low_c": 10.3
+     "rain_mm": 2.8,
+     "tmax_avg_c": 23.5,
+     "tmin_avg_c": 11.9,
+     "tmax_peak_c": 25.9,
+     "tmax_peak_date": "2027-01-01",
+     "tmax_peak_lead_days": 9,
+     "tmin_low_c": 9.7
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -1869,29 +1870,29 @@
     "past7": {
      "days": 7,
      "rain_mm": 13.0,
-     "tmax_avg_c": 23.1,
-     "tmin_avg_c": 9.3,
+     "tmax_avg_c": 22.0,
+     "tmin_avg_c": 8.6,
      "tmax_peak_c": 27.0,
      "tmax_peak_date": "2026-12-18",
-     "tmax_peak_lead_days": 3,
-     "tmin_low_c": 7.8
+     "tmax_peak_lead_days": 2,
+     "tmin_low_c": 5.0
     },
     "next14": {
      "days": 14,
-     "rain_mm": 50.7,
-     "tmax_avg_c": 16.6,
+     "rain_mm": 55.8,
+     "tmax_avg_c": 16.5,
      "tmin_avg_c": 9.3,
-     "tmax_peak_c": 21.2,
+     "tmax_peak_c": 21.8,
      "tmax_peak_date": "2026-12-27",
-     "tmax_peak_lead_days": 5,
-     "tmin_low_c": 5.0
+     "tmax_peak_lead_days": 4,
+     "tmin_low_c": 5.1
     },
     "source": "open-meteo",
     "flag": "normal",
     "note": "No weather-driven supply disruption signals in the 2-4 week window.",
     "flag_kind": null,
     "available": true,
-    "nws_narrative": "This Afternoon: Sunny, with a high near 58. North northeast wind around 10 mph, with gusts as high as 20 mph.",
+    "nws_narrative": "This Afternoon: Sunny, with a high near 62. North wind around 5 mph.",
     "stage": null
    },
    {
@@ -1902,29 +1903,29 @@
     "past7": {
      "days": 7,
      "rain_mm": 13.7,
-     "tmax_avg_c": 23.2,
-     "tmin_avg_c": 8.6,
+     "tmax_avg_c": 22.0,
+     "tmin_avg_c": 8.1,
      "tmax_peak_c": 27.0,
      "tmax_peak_date": "2026-12-18",
-     "tmax_peak_lead_days": 3,
-     "tmin_low_c": 8.2
+     "tmax_peak_lead_days": 2,
+     "tmin_low_c": 4.7
     },
     "next14": {
      "days": 14,
-     "rain_mm": 64.2,
-     "tmax_avg_c": 16.6,
-     "tmin_avg_c": 8.0,
-     "tmax_peak_c": 22.4,
-     "tmax_peak_date": "2026-12-28",
-     "tmax_peak_lead_days": 6,
-     "tmin_low_c": 4.7
+     "rain_mm": 75.6,
+     "tmax_avg_c": 17.0,
+     "tmin_avg_c": 8.7,
+     "tmax_peak_c": 23.5,
+     "tmax_peak_date": "2026-12-27",
+     "tmax_peak_lead_days": 4,
+     "tmin_low_c": 5.3
     },
     "source": "open-meteo",
     "flag": "normal",
     "note": "No weather-driven supply disruption signals in the 2-4 week window.",
     "flag_kind": null,
     "available": true,
-    "nws_narrative": "This Afternoon: Sunny, with a high near 60. Northwest wind around 5 mph.",
+    "nws_narrative": "This Afternoon: Sunny, with a high near 62. Northwest wind around 5 mph.",
     "stage": null
    },
    {
@@ -1934,23 +1935,23 @@
     "role": "Own 600ha + La Loma + main packhouse \u2014 highest weight",
     "past7": {
      "days": 7,
-     "rain_mm": 11.7,
+     "rain_mm": 11.9,
      "tmax_avg_c": 22.3,
-     "tmin_avg_c": 13.9,
-     "tmax_peak_c": 23.1,
-     "tmax_peak_date": "2026-12-15",
+     "tmin_avg_c": 13.8,
+     "tmax_peak_c": 23.0,
+     "tmax_peak_date": "2026-12-16",
      "tmax_peak_lead_days": 0,
-     "tmin_low_c": 13.1
+     "tmin_low_c": 12.4
     },
     "next14": {
      "days": 14,
-     "rain_mm": 94.3,
-     "tmax_avg_c": 21.0,
-     "tmin_avg_c": 13.1,
-     "tmax_peak_c": 22.6,
-     "tmax_peak_date": "2026-12-22",
-     "tmax_peak_lead_days": 0,
-     "tmin_low_c": 12.1
+     "rain_mm": 119.6,
+     "tmax_avg_c": 20.9,
+     "tmin_avg_c": 12.9,
+     "tmax_peak_c": 22.5,
+     "tmax_peak_date": "2026-12-24",
+     "tmax_peak_lead_days": 1,
+     "tmin_low_c": 10.9
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -1966,23 +1967,23 @@
     "role": "220 contract growers across Caldas/Quind\u00edo/Risaralda",
     "past7": {
      "days": 7,
-     "rain_mm": 8.4,
+     "rain_mm": 9.5,
      "tmax_avg_c": 25.1,
-     "tmin_avg_c": 14.1,
+     "tmin_avg_c": 14.0,
      "tmax_peak_c": 25.5,
      "tmax_peak_date": "2026-12-16",
-     "tmax_peak_lead_days": 1,
+     "tmax_peak_lead_days": 0,
      "tmin_low_c": 12.8
     },
     "next14": {
      "days": 14,
-     "rain_mm": 72.1,
+     "rain_mm": 74.7,
      "tmax_avg_c": 23.3,
      "tmin_avg_c": 14.0,
-     "tmax_peak_c": 25.4,
-     "tmax_peak_date": "2026-12-22",
-     "tmax_peak_lead_days": 0,
-     "tmin_low_c": 12.5
+     "tmax_peak_c": 25.5,
+     "tmax_peak_date": "2026-12-24",
+     "tmax_peak_lead_days": 1,
+     "tmin_low_c": 12.9
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -1998,22 +1999,22 @@
     "role": "Operational center, 370ac + packhouse",
     "past7": {
      "days": 7,
-     "rain_mm": 0.8,
-     "tmax_avg_c": 29.3,
-     "tmin_avg_c": 23.9,
-     "tmax_peak_c": 30.3,
-     "tmax_peak_date": "2026-12-15",
-     "tmax_peak_lead_days": 0,
+     "rain_mm": 1.4,
+     "tmax_avg_c": 29.1,
+     "tmin_avg_c": 24.0,
+     "tmax_peak_c": 30.0,
+     "tmax_peak_date": "2026-12-18",
+     "tmax_peak_lead_days": 2,
      "tmin_low_c": 23.3
     },
     "next14": {
      "days": 14,
-     "rain_mm": 5.0,
-     "tmax_avg_c": 29.3,
-     "tmin_avg_c": 24.6,
-     "tmax_peak_c": 29.9,
+     "rain_mm": 3.5,
+     "tmax_avg_c": 29.4,
+     "tmin_avg_c": 24.7,
+     "tmax_peak_c": 30.0,
      "tmax_peak_date": "2027-01-01",
-     "tmax_peak_lead_days": 10,
+     "tmax_peak_lead_days": 9,
      "tmin_low_c": 23.9
     },
     "source": "open-meteo",
@@ -2030,27 +2031,27 @@
     "role": "Northern coast \u2014 the El Ni\u00f1o flood corridor",
     "past7": {
      "days": 7,
-     "rain_mm": 46.6,
+     "rain_mm": 55.4,
      "tmax_avg_c": 30.2,
-     "tmin_avg_c": 23.1,
+     "tmin_avg_c": 23.2,
      "tmax_peak_c": 32.0,
      "tmax_peak_date": "2026-12-20",
-     "tmax_peak_lead_days": 5,
-     "tmin_low_c": 21.8
+     "tmax_peak_lead_days": 4,
+     "tmin_low_c": 22.4
     },
     "next14": {
      "days": 14,
-     "rain_mm": 477.6,
-     "tmax_avg_c": 31.3,
-     "tmin_avg_c": 23.7,
-     "tmax_peak_c": 33.2,
+     "rain_mm": 260.3,
+     "tmax_avg_c": 31.4,
+     "tmin_avg_c": 23.9,
+     "tmax_peak_c": 33.0,
      "tmax_peak_date": "2026-12-26",
-     "tmax_peak_lead_days": 4,
-     "tmin_low_c": 22.6
+     "tmax_peak_lead_days": 3,
+     "tmin_low_c": 23.3
     },
     "source": "open-meteo",
     "flag": "watch",
-    "note": "Heavy rain ahead (478 mm/14d) \u2014 expect harvest and packing slowdowns hitting arrivals in 2-4 weeks.",
+    "note": "Heavy rain ahead (260 mm/14d) \u2014 expect harvest and packing slowdowns hitting arrivals in 2-4 weeks.",
     "flag_kind": "rain",
     "available": true,
     "stage": "sizing"
@@ -2062,23 +2063,23 @@
     "role": "Mid-to-large partner producers",
     "past7": {
      "days": 7,
-     "rain_mm": 0.9,
+     "rain_mm": 0.3,
      "tmax_avg_c": 31.2,
      "tmin_avg_c": 25.6,
      "tmax_peak_c": 31.9,
      "tmax_peak_date": "2026-12-19",
-     "tmax_peak_lead_days": 4,
+     "tmax_peak_lead_days": 3,
      "tmin_low_c": 25.4
     },
     "next14": {
      "days": 14,
-     "rain_mm": 10.0,
-     "tmax_avg_c": 31.3,
-     "tmin_avg_c": 26.1,
-     "tmax_peak_c": 31.9,
-     "tmax_peak_date": "2026-12-28",
-     "tmax_peak_lead_days": 6,
-     "tmin_low_c": 25.3
+     "rain_mm": 18.3,
+     "tmax_avg_c": 31.2,
+     "tmin_avg_c": 25.8,
+     "tmax_peak_c": 32.3,
+     "tmax_peak_date": "2026-12-23",
+     "tmax_peak_lead_days": 0,
+     "tmin_low_c": 25.2
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -2094,23 +2095,23 @@
     "role": "Cloud forest, Amazon-facing \u2014 different regime",
     "past7": {
      "days": 7,
-     "rain_mm": 80.0,
-     "tmax_avg_c": 27.0,
-     "tmin_avg_c": 18.4,
+     "rain_mm": 82.2,
+     "tmax_avg_c": 26.9,
+     "tmin_avg_c": 18.3,
      "tmax_peak_c": 27.7,
      "tmax_peak_date": "2026-12-16",
-     "tmax_peak_lead_days": 1,
+     "tmax_peak_lead_days": 0,
      "tmin_low_c": 16.5
     },
     "next14": {
      "days": 14,
-     "rain_mm": 188.1,
-     "tmax_avg_c": 25.8,
-     "tmin_avg_c": 18.5,
-     "tmax_peak_c": 27.5,
-     "tmax_peak_date": "2026-12-30",
-     "tmax_peak_lead_days": 8,
-     "tmin_low_c": 17.8
+     "rain_mm": 215.4,
+     "tmax_avg_c": 25.5,
+     "tmin_avg_c": 18.6,
+     "tmax_peak_c": 27.2,
+     "tmax_peak_date": "2026-12-24",
+     "tmax_peak_lead_days": 1,
+     "tmin_low_c": 18.0
     },
     "source": "open-meteo",
     "flag": "normal",
@@ -3360,7 +3361,7 @@
     "weather_wet": true
    }
   ],
-  "fetched_at": "2026-12-23T00:08:53+00:00"
+  "fetched_at": "2026-12-24T00:09:21+00:00"
  },
  "meta": {
   "notes": [],
